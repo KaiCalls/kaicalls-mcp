@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "kaicalls",
+  "version": "1.0.0",
+  "description": "A phone number for your business or your AI agent. Kai, your secretary, answers your calls and can phone a US or Canada business for you and report back what they said. Read recent calls, transcripts and texts, and change your greeting and hours.",
+  "author": {
+    "name": "KaiCalls",
+    "url": "https://www.kaicalls.com"
+  },
+  "homepage": "https://www.kaicalls.com",
+  "repository": "https://github.com/KaiCalls/kaicalls-mcp",
+  "license": "MIT",
+  "keywords": ["phone", "calls", "secretary", "sms", "business-line"]
+}
