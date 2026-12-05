@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "kaicalls",
-  "version": "1.1.0",
-  "description": "A secretary for your business phone. Kai answers the calls you miss, takes the details and texts you; Hermes tells you what you missed, calls customers back and changes what Kai says.",
+  "version": "1.2.0",
+  "description": "A secretary for your business phone, and a phone number for your agent. Kai answers the calls you miss and texts you; Hermes tells you what you missed and calls customers back. CallMCP lets Hermes call businesses for you, wait on hold and join meetings.",
   "author": {
     "name": "KaiCalls",
     "url": "https://www.kaicalls.com"
@@ -18,7 +18,13 @@
     "voicemail",
     "leads",
     "sms",
-    "kaicalls"
+    "kaicalls",
+    "calls",
+    "phone-number",
+    "hold",
+    "meetings",
+    "errands",
+    "callmcp"
   ],
   "extensions": {
     "com.nousresearch.hermes": {
@@ -26,11 +32,14 @@
         "api_key": {
           "type": "secret",
           "env": "KAICALLS_API_KEY",
-          "description": "Your KaiCalls key (starts with kc_live_). Create one at kaicalls.com under Settings > API Keys."
+          "description": "Your KaiCalls key (starts with kc_live_). One key signs in both servers. Create one at kaicalls.com under Settings > API Keys."
         }
       },
       "servers": {
         "kaicalls": {
+          "trust": "untrusted"
+        },
+        "callmcp": {
           "trust": "untrusted"
         }
       }

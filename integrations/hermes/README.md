@@ -15,8 +15,14 @@ With this plugin, Hermes runs that line for you:
 - **Change what Kai says.** New greeting, new hours, closed Friday, "we don't do
   roofs": tell Hermes and it updates Kai.
 
-Looking for a phone number for your agent to make its own calls? See the
-[CallMCP plugin](../hermes-callmcp) instead.
+The package also carries **CallMCP**, which gives your agent a phone number of its
+own. Ask Hermes to call the pharmacy, the landlord or a shop: Kai places the call,
+gets through the phone menu, asks your question and reports what they said. It waits
+on hold and rings you when a real person picks up, texts from its own number, and
+joins Zoom, Google Meet, Microsoft Teams or Webex meetings and emails you a summary.
+Your first call to a US or Canada business line is free.
+
+One key signs in both servers.
 
 ## Install
 
@@ -46,15 +52,20 @@ and pay on the page it gives you.
 
 > We're closed the Friday after Thanksgiving. Make sure Kai tells callers.
 
+> Call the Walgreens on Main Street and ask if my prescription is ready. It's under Jane Doe.
+
+> Join my 2pm Zoom and send me the notes: https://zoom.us/j/...
+
 ## What's in the package
 
 This is a portable Agent Plugins v1 package. It contains no plugin code.
 
 | File | What it does |
 |---|---|
-| `plugin.json` | Package manifest. Declares the `KAICALLS_API_KEY` secret and marks the server `untrusted`, so Hermes asks before every call, text or change. |
-| `mcp.json` | The hosted KaiCalls server, `https://www.kaicalls.com/api/mcp` (Streamable HTTP), signed in with your key. |
+| `plugin.json` | Package manifest. Declares the `KAICALLS_API_KEY` secret and marks both servers `untrusted`, so Hermes asks before every call, text, meeting or change. |
+| `mcp.json` | Two hosted servers (Streamable HTTP), both signed in with your key: `kaicalls` at `https://www.kaicalls.com/api/mcp` runs your business line; `callmcp` at `https://callmcp.ai/mcp` places calls, texts and joins meetings for you. |
 | `skills/kaicalls/SKILL.md` | Tells the agent how to catch you up, reply, call back, change what Kai says and set up a line. |
+| `skills/callmcp/SKILL.md` | Tells the agent how to place calls, answer Kai's questions mid-call, wait on hold, text and join meetings. |
 
 ## Safety
 
@@ -67,10 +78,12 @@ This is a portable Agent Plugins v1 package. It contains no plugin code.
 ## Disclosure
 
 - Hosted-only connector with no local code. Every tool call, with its arguments,
-  goes to `www.kaicalls.com` over HTTPS, signed with your key as a bearer header.
-- Call audio, transcripts, voicemails, texts, caller details and phone numbers are
-  handled by KaiCalls.
-- The business line needs a paid KaiCalls plan. See
+  goes to `www.kaicalls.com` or `callmcp.ai` over HTTPS, signed with your key as a
+  bearer header. Both are run by KaiCalls.
+- Call audio, transcripts, voicemails, texts, meeting notes, caller details and phone
+  numbers are handled by KaiCalls.
+- The business line needs a paid KaiCalls plan. After the free first call, CallMCP
+  use counts toward a paid KaiCalls plan. See
   [pricing](https://www.kaicalls.com/pricing).
 - The tool set is served by the remote server at runtime and is not covered by the
   catalog's pinned commit.
