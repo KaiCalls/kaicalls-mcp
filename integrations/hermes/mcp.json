@@ -7,6 +7,13 @@
       "headers": {
         "Authorization": "Bearer ${KAICALLS_API_KEY}"
       }
+    },
+    "callmcp": {
+      "type": "streamable-http",
+      "url": "https://callmcp.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer ${KAICALLS_API_KEY}"
+      }
     }
   }
 }

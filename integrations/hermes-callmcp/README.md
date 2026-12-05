@@ -2,6 +2,10 @@
 
 **Give your Hermes agent a phone number.**
 
+> In the Hermes plugin catalog, CallMCP ships inside the [`kaicalls` package](../hermes)
+> (`hermes plugins install kaicalls`), which carries both servers and both skills on one
+> key. This folder stays for direct installs.
+
 Ask Hermes to call the pharmacy, the landlord or the shop down the street. Kai, the
 phone assistant behind CallMCP, places the call, gets through the phone menu, asks
 your question and tells Hermes what they said. If Kai needs something only you know,
