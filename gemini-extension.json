@@ -1,7 +1,7 @@
 {
   "name": "kaicalls",
   "version": "1.2.0",
-  "description": "Give your agent a phone: it calls businesses and reports back. First call free, no card.",
+  "description": "Your agent calls any business and tells you what they said. First call free, no card.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "kaicalls": {

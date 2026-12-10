@@ -1,12 +1,12 @@
 # KaiCalls MCP — Phone Call MCP Server
 
-> **Give your agent a phone: it calls businesses and reports back. First call free, no card.**
+> **Your agent calls any business and tells you what they said. First call free, no card.**
 
 Your agent hands Kai a business's number and a question. Kai calls, asks, presses
 through phone menus, and your agent gets back what the business said. It works in
 any MCP client (Claude, ChatGPT, Cursor, your own agent) through one hosted server.
 The same server can also give a business its own line that Kai answers. See
-[current plans and pricing](https://www.kaicalls.com/pricing).
+[current plans and pricing](https://www.kaicalls.com/pricing?utm_source=github&utm_medium=readme).
 
 This repository is the **public connector definition** for the hosted KaiCalls MCP
 server — it documents the endpoint, authentication, and tool catalog so MCP clients
@@ -23,7 +23,7 @@ connect to the live endpoint below with your KaiCalls account.
 | **Setup endpoint** | `https://www.kaicalls.com/api/mcp/acquisition` (setup-only subset for first-time buyers) |
 | **Tools** | 190 on the account endpoint (65 read-only, 125 write/setup, per the live server card on 2026-11-12); 37 on the setup endpoint |
 | **Homepage** | [KaiCalls](https://www.kaicalls.com?utm_source=mcp_registry&utm_medium=directory) |
-| **Provider** | [KaiCalls](https://www.kaicalls.com) · connor@kaicalls.com |
+| **Provider** | [KaiCalls](https://www.kaicalls.com?utm_source=github&utm_medium=readme) · connor@kaicalls.com |
 | **License** | [MIT](LICENSE) (connector definitions and docs) |
 | **Status** | GA — live in production |
 
@@ -144,7 +144,7 @@ docker run -i --rm -e KAICALLS_API_KEY=kc_live_... kaicalls-mcp
 # or without Docker: KAICALLS_API_KEY=kc_live_... node stdio-proxy.mjs
 ```
 
-`initialize` and `tools/list` work without a key. `tools/call` needs `KAICALLS_API_KEY`, which you create at https://www.kaicalls.com/dashboard/settings/api-keys.
+`initialize` and `tools/list` work without a key. `tools/call` needs `KAICALLS_API_KEY`, which you create at https://www.kaicalls.com/dashboard/settings/api-keys?utm_source=github&utm_medium=readme.
 
 ## Tools
 
@@ -421,14 +421,14 @@ Use [kaicalls-js](https://github.com/KaiCalls/kaicalls-js) for JavaScript/TypeSc
 ## Links
 
 - **Homepage** — https://www.kaicalls.com?utm_source=mcp_registry&utm_medium=directory
-- **KaiCalls account & dashboard** — https://www.kaicalls.com
-- **API docs** — https://www.kaicalls.com/docs/api
-- **Privacy** — https://www.kaicalls.com/privacy-policy
-- **Terms** — https://www.kaicalls.com/terms-of-service
-- **Support** — https://www.kaicalls.com/contact · connor@kaicalls.com
+- **KaiCalls account & dashboard** — https://www.kaicalls.com?utm_source=github&utm_medium=readme
+- **API docs** — https://www.kaicalls.com/docs/api?utm_source=github&utm_medium=readme
+- **Privacy** — https://www.kaicalls.com/privacy-policy?utm_source=github&utm_medium=readme
+- **Terms** — https://www.kaicalls.com/terms-of-service?utm_source=github&utm_medium=readme
+- **Support** — https://www.kaicalls.com/contact?utm_source=github&utm_medium=readme · connor@kaicalls.com
 
 ## License
 
 The connector definitions and documentation in this repository are released under
 the [MIT License](LICENSE). The KaiCalls service itself is a proprietary hosted
-product governed by its [Terms of Service](https://www.kaicalls.com/terms-of-service).
+product governed by its [Terms of Service](https://www.kaicalls.com/terms-of-service?utm_source=github&utm_medium=readme).
