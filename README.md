@@ -21,6 +21,7 @@ connect to the live endpoint below with your KaiCalls account.
 | **Transport** | Streamable HTTP (JSON-RPC over HTTP POST) |
 | **Auth** | OAuth 2.1 (PKCE S256 + DCR) **or** `kc_live_` API key as Bearer |
 | **Setup endpoint** | `https://www.kaicalls.com/api/mcp/acquisition` (setup-only subset for first-time buyers) |
+| **Calling endpoint** | `https://www.kaicalls.com/api/mcp/calls` (19 tools: place a call, follow it live, read what they said) |
 | **Tools** | 190 on the account endpoint (65 read-only, 125 write/setup, per the live server card on 2026-11-12); 37 on the setup endpoint |
 | **Homepage** | [KaiCalls](https://www.kaicalls.com?utm_source=mcp_registry&utm_medium=directory) |
 | **Provider** | [KaiCalls](https://www.kaicalls.com?utm_source=github&utm_medium=readme) · connor@kaicalls.com |
@@ -33,7 +34,7 @@ connect to the live endpoint below with your KaiCalls account.
 
 - **One call, one answer.** `make_call` takes a US or Canada business number and what to ask (a shop, clinic, office or restaurant). Kai places the call, presses keys on phone menus, and `check_call_status` returns what the business said. Kai says up front that it is an assistant calling for someone, and it does not place AI calls to cell phones.
 - **The first call is free.** A new account gets its first call to a US or Canada business line (landline, VoIP or toll-free) at no charge: no card and no ID check. The person signs in to KaiCalls once (Google, passkey, or email and password) when the client connects. The free call is capped at five minutes, one per person, and the number of free calls each day is limited. After that, calls run on a plan: see [kaicalls.com/ai-agent-phone-number](https://www.kaicalls.com/ai-agent-phone-number?utm_source=mcp_registry&utm_medium=directory).
-- **Two endpoints, one server.** `https://www.kaicalls.com/api/mcp` is the full set of tools for an account; `https://www.kaicalls.com/api/mcp/acquisition` is the short set a new user needs to get a business line. Sign in with OAuth 2.1, or send a `kc_live_` key in `X-KaiCalls-API-Key`.
+- **Three endpoints, one server.** `https://www.kaicalls.com/api/mcp` is the full set of tools for an account; `https://www.kaicalls.com/api/mcp/calls` is the 19 tools an agent needs to call a business and report back; `https://www.kaicalls.com/api/mcp/acquisition` is the short set a new user needs to get a business line. Sign in with OAuth 2.1, or send a `kc_live_` key in `X-KaiCalls-API-Key`.
 
 ---
 
