@@ -51,10 +51,30 @@ connect to the live endpoint below with your KaiCalls account.
 
 ---
 
+## Official listings
+
+KaiCalls is listed on these agent networks and MCP directories. Each listing points
+back to [kaicalls.com](https://www.kaicalls.com/ai-agents?utm_source=github&utm_medium=readme).
+
+| Network | Listing | Install |
+|---|---|---|
+| ChatGPT | [KaiCalls app in the ChatGPT directory](https://chatgpt.com/plugins/plugin_asdk_app_6a39991eaf2c8191b140983518666545) | Press Connect, sign in |
+| Hermes Agent | [Hermes plugin catalog](https://hermesagent.com/marketplace/kaicalls) | `hermes plugins install kaicalls` |
+| Gemini CLI | [Gemini CLI extensions gallery](https://geminicli.com/extensions/?name=KaiCallskaicalls-mcp) | `gemini extensions install https://github.com/KaiCalls/kaicalls-mcp` |
+| Official MCP Registry | [`com.kaicalls/kaicalls`](https://registry.modelcontextprotocol.io/v0/servers?search=com.kaicalls/kaicalls) | Any registry-aware client (VS Code, Windsurf) |
+| Glama | [glama.ai/mcp/servers/KaiCalls/kaicalls-mcp](https://glama.ai/mcp/servers/KaiCalls/kaicalls-mcp) | |
+| PulseMCP | [pulsemcp.com/servers/kaicalls](https://www.pulsemcp.com/servers/kaicalls) | |
+| mcpservers.org | [mcpservers.org/servers/cgallic/kaicalls-mcp](https://mcpservers.org/servers/cgallic/kaicalls-mcp) | |
+| A2A Registry | [KaiCallsAgent](https://a2aregistry.org/agents/66b6ae88-5803-47a3-9b37-fe82e2108bad/) | |
+| npm (OpenClaw) | [@kaicalls/kaicalls](https://www.npmjs.com/package/@kaicalls/kaicalls) | See [`integrations/openclaw`](integrations/openclaw) |
+
+Every other MCP client connects to `https://www.kaicalls.com/api/mcp`; setup for each
+one is in the [AI connectors guide](https://www.kaicalls.com/docs/api/connectors?utm_source=github&utm_medium=readme).
+
 ## Agent frameworks
 
 - **OpenClaw:** [`integrations/openclaw`](integrations/openclaw) is the KaiCalls plugin. It adds 8 call and text tools, plus a `kaicalls` channel so texts to your agent's number start an agent turn. ClawHub publication is pending.
-- **Hermes Agent:** [`integrations/hermes`](integrations/hermes) is a portable Agent Plugins v1 package (the hosted MCP server plus a skill). Install it with `hermes plugins install https://github.com/KaiCalls/kaicalls-mcp/tree/main/integrations/hermes`.
+- **Hermes Agent:** [`integrations/hermes`](integrations/hermes) is a portable Agent Plugins v1 package (the hosted MCP server plus a skill). It is in the [Hermes plugin catalog](https://hermesagent.com/marketplace/kaicalls); install it with `hermes plugins install kaicalls`.
 
 ## Quick connect
 
