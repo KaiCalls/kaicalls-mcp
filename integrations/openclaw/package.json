@@ -9,7 +9,7 @@
     "url": "git+https://github.com/KaiCalls/kaicalls-mcp.git",
     "directory": "integrations/openclaw"
   },
-  "homepage": "https://www.kaicalls.com/ai-agent-phone-number",
+  "homepage": "https://www.kaicalls.com/ai-agent-phone-number?utm_source=npm&utm_medium=package",
   "keywords": [
     "kaicalls",
     "openclaw",
