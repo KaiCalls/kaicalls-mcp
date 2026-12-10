@@ -1,6 +1,6 @@
 # KaiCalls MCP — Phone Call MCP Server
 
-> **Your agent calls any business and tells you what they said. First call free, no card.**
+> **Your agent calls any business and tells you what they said. First US/Canada business call free.**
 
 Your agent hands Kai a business's number and a question. Kai calls, asks, presses
 through phone menus, and your agent gets back what the business said. It works in
@@ -32,7 +32,7 @@ connect to the live endpoint below with your KaiCalls account.
 ## For agent builders: give your agent a phone
 
 - **One call, one answer.** `make_call` takes a US or Canada business number and what to ask (a shop, clinic, office or restaurant). Kai places the call, presses keys on phone menus, and `check_call_status` returns what the business said. Kai says up front that it is an assistant calling for someone, and it does not place AI calls to cell phones.
-- **The first call is free.** A new account gets its first call to a US or Canada business line (landline, VoIP or toll-free) at no charge: no card and no ID check. The person signs in to KaiCalls once (Google, passkey, or email and password) when the client connects. The free call is capped at five minutes. After that, calls run on a plan: see [kaicalls.com/ai-agent-phone-number](https://www.kaicalls.com/ai-agent-phone-number?utm_source=mcp_registry&utm_medium=directory).
+- **The first call is free.** A new account gets its first call to a US or Canada business line (landline, VoIP or toll-free) at no charge: no card and no ID check. The person signs in to KaiCalls once (Google, passkey, or email and password) when the client connects. The free call is capped at five minutes, one per person, and the number of free calls each day is limited. After that, calls run on a plan: see [kaicalls.com/ai-agent-phone-number](https://www.kaicalls.com/ai-agent-phone-number?utm_source=mcp_registry&utm_medium=directory).
 - **Two endpoints, one server.** `https://www.kaicalls.com/api/mcp` is the full set of tools for an account; `https://www.kaicalls.com/api/mcp/acquisition` is the short set a new user needs to get a business line. Sign in with OAuth 2.1, or send a `kc_live_` key in `X-KaiCalls-API-Key`.
 
 ---
