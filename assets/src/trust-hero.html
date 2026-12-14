@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="styles.css">
+<style>
+.card{width:1280px;height:320px;display:flex}
+.left{position:relative;flex:1;padding:50px 0 0 56px}
+h1{font-size:68px;line-height:1}
+h1 i{font-style:normal;color:var(--blue)}
+.sub{font-size:23px;line-height:1.42;color:var(--muted);margin-top:20px;max-width:700px}
+.by{display:flex;align-items:center;gap:11px;margin-top:26px;font-size:18px;color:var(--faint);font-weight:500}
+.by img{width:34px;height:34px;border-radius:50%;background:#DCE7FB;object-fit:cover;object-position:50% 0}
+html.dark .by img{background:#243352}
+.by b{color:var(--ink);font-weight:600}
+.right{width:452px;border-left:1px solid var(--border);background:var(--panel);padding:0 36px;display:flex;flex-direction:column;justify-content:center}
+.cap{font-size:14px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--faint);margin-bottom:12px;display:flex;justify-content:space-between}
+.r{display:flex;align-items:center;gap:14px;height:44px;border-top:1px solid var(--border);font-size:20px}
+.r svg{width:24px;height:24px;flex:none}
+.r svg circle{fill:var(--blue)}.r svg path{stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+html.dark .r svg path{stroke:#0B1220}
+.r span{margin-left:auto;color:var(--faint);font-size:16px}
+.out{margin-top:10px;height:46px;border-radius:10px;background:var(--blue-soft);border:1px solid var(--blue-line);display:flex;align-items:center;padding:0 16px;font-size:19px;color:var(--blue-ink);font-weight:600;gap:10px}
+.out em{font-style:normal;color:var(--muted);font-weight:400}
+</style></head><body>
+<div class="card">
+  <div class="left">
+    <div class="grid" style="-webkit-mask-image:linear-gradient(90deg,transparent 40%,#000)"></div>
+    <h1 class="h">call<i>-</i>trust<i>-</i>kit</h1>
+    <p class="sub">Consent, disclosure, quiet hours and opt-out rules for AI phone agents. Pure functions, JSON Schemas, a CLI.</p>
+    <div class="by"><img src="../kai-icon-transparent.png">by <b>KaiCalls</b></div>
+  </div>
+  <div class="right mono">
+    <div class="cap"><span>Before the call</span><span>4 checks</span></div>
+    <div class="r"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><path d="M7 12.5 10.5 16 17 8.5"/></svg>consent<span>on record</span></div>
+    <div class="r"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><path d="M7 12.5 10.5 16 17 8.5"/></svg>disclosure<span>spoken first</span></div>
+    <div class="r"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><path d="M7 12.5 10.5 16 17 8.5"/></svg>quiet hours<span>local time</span></div>
+    <div class="r"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><path d="M7 12.5 10.5 16 17 8.5"/></svg>opt-out<span>honored</span></div>
+    <div class="out"><em>→</em> allowed: true</div>
+  </div>
+</div></body></html>

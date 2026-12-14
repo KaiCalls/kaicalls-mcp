@@ -39,7 +39,7 @@ Add a remote (Streamable HTTP) MCP server:
 
 ## Verifying the connection
 
-A successful connect to the account endpoint lists 171 tools. Good first calls (all read-only):
+A successful connect to the account endpoint lists more than 200 tools. Good first calls (all read-only):
 
 - `list_agents` — confirms the account + business scope
 - `get_business_info` — business profile + recent call stats

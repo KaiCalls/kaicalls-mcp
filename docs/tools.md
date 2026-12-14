@@ -1,9 +1,9 @@
 # KaiCalls MCP — Tool Catalog
 
-The account endpoint exposes 171 tools (60 read-only, 111 write/setup). This page
+The account endpoint exposes more than 200 tools. This page
 covers the 22 core call, lead and operational-setup tools in depth. The full list of
-all 171 tools, with scope, safety hints and a one-line description, is in the
-[README](../README.md#tools). Every surface that advertises the KaiCalls inventory
+every tool, with a read or write tag and a one-line description, is in the
+[README](../README.md#all-tools). Every surface that advertises the KaiCalls inventory
 (this repo, `/.well-known/mcp.json`, the server card, and the live `tools/list`) is
 derived from one source of truth, so descriptions and safety annotations never drift.
 Descriptions, scopes, annotations and output schemas are in [`../mcp.json`](../mcp.json);
