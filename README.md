@@ -9,11 +9,10 @@
 
 <br><br>
 
-[![Glama](https://glama.ai/mcp/servers/KaiCalls/kaicalls-mcp/badge)](https://glama.ai/mcp/servers/KaiCalls/kaicalls-mcp)
+[![Glama](https://glama.ai/mcp/servers/KaiCalls/kaicalls-mcp/badges/score.svg)](https://glama.ai/mcp/servers/KaiCalls/kaicalls-mcp)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.kaicalls%2Fkaicalls-2563EB?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=com.kaicalls/kaicalls)
 [![Transport](https://img.shields.io/badge/transport-streamable_HTTP-111827?style=flat-square)](#connect-in-one-minute)
 [![License: MIT](https://img.shields.io/badge/license-MIT-111827?style=flat-square)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/KaiCalls/kaicalls-mcp?style=flat-square&color=2563EB)](https://github.com/KaiCalls/kaicalls-mcp/stargazers)
 
 **[Connect](#connect-in-one-minute)** · **[See a real call](#a-real-call)** · **[What Kai does](#what-kai-does)** · **[All tools](#all-tools)** · **[kaicalls.com](https://www.kaicalls.com?utm_source=github&utm_medium=readme)**
 
