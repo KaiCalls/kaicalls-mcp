@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "kaicalls",
+  "description": "KaiCalls: give your agent a phone. Kai answers a business line like a secretary and calls businesses for you.",
+  "owner": { "name": "KaiCalls", "url": "https://www.kaicalls.com" },
+  "plugins": [
+    {
+      "name": "kaicalls",
+      "source": "./plugins/kaicalls",
+      "description": "Put Kai on a phone number for your business in one prompt, and have Kai call businesses for you.",
+      "category": "productivity",
+      "tags": ["phone", "voice", "calls", "mcp", "business-line"]
+    }
+  ]
+}
