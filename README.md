@@ -9,7 +9,6 @@
 
 <br><br>
 
-[![Glama](https://glama.ai/mcp/servers/KaiCalls/kaicalls-mcp/badges/score.svg)](https://glama.ai/mcp/servers/KaiCalls/kaicalls-mcp)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.kaicalls%2Fkaicalls-2563EB?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=com.kaicalls/kaicalls)
 [![Transport](https://img.shields.io/badge/transport-streamable_HTTP-111827?style=flat-square)](#connect-in-one-minute)
 [![License: MIT](https://img.shields.io/badge/license-MIT-111827?style=flat-square)](LICENSE)
@@ -30,13 +29,23 @@ It's a hosted MCP server. Nothing to install, no telephony to wire up, no carrie
 
 | Client | How |
 |---|---|
-| **Claude** (web, desktop) | **[Add KaiCalls to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=KaiCalls&connectorUrl=https%3A%2F%2Fwww.kaicalls.com%2Fapi%2Fmcp)**, press Add, sign in. Workspace owners can [add it for everyone](https://claude.ai/admin-settings/connectors?modal=add-custom-connector&connectorName=KaiCalls&connectorUrl=https%3A%2F%2Fwww.kaicalls.com%2Fapi%2Fmcp). |
-| **ChatGPT** | Open the [KaiCalls app](https://chatgpt.com/plugins/plugin_asdk_app_6a39991eaf2c8191b140983518666545) in the ChatGPT directory and press Connect. |
-| **Cursor** | **[Add to Cursor](https://cursor.com/install-mcp?name=kaicalls&config=eyJ1cmwiOiAiaHR0cHM6Ly93d3cua2FpY2FsbHMuY29tL2FwaS9tY3AifQ%3D%3D)**, or paste the JSON below into `~/.cursor/mcp.json`. |
+| **Claude** | **[Add KaiCalls to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=KaiCalls&connectorUrl=https%3A%2F%2Fwww.kaicalls.com%2Fapi%2Fmcp)**, press Add, sign in. Owners can [add it for the workspace](https://claude.ai/admin-settings/connectors?modal=add-custom-connector&connectorName=KaiCalls&connectorUrl=https%3A%2F%2Fwww.kaicalls.com%2Fapi%2Fmcp). |
+| **ChatGPT** | Open the [KaiCalls app](https://chatgpt.com/plugins/plugin_asdk_app_6a39991eaf2c8191b140983518666545) and press Connect. |
+| **Cursor** | **[Add to Cursor](https://cursor.com/install-mcp?name=kaicalls&config=eyJ1cmwiOiAiaHR0cHM6Ly93d3cua2FpY2FsbHMuY29tL2FwaS9tY3AifQ%3D%3D)** |
 | **VS Code** | **[Install in VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=kaicalls&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//www.kaicalls.com/api/mcp%22%7D)** |
-| **Hermes Agent** | `hermes plugins install kaicalls` ([catalog page](https://hermesagent.com/marketplace/kaicalls)) |
-| **Gemini CLI** | `gemini extensions install https://github.com/KaiCalls/kaicalls-mcp` |
-| **Claude Code** | `claude mcp add --transport http kaicalls https://www.kaicalls.com/api/mcp` |
+
+From a terminal:
+
+```bash
+# Hermes Agent
+hermes plugins install kaicalls
+
+# Gemini CLI
+gemini extensions install https://github.com/KaiCalls/kaicalls-mcp
+
+# Claude Code
+claude mcp add --transport http kaicalls https://www.kaicalls.com/api/mcp
+```
 
 Any other MCP client takes the same remote server:
 
@@ -109,10 +118,6 @@ Try it with a ready-made task: **[check stock and total price](examples/stock.md
 
 ## What Kai does
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### Kai makes calls
 
 For agents that need something only a phone call gets.
@@ -120,13 +125,10 @@ For agents that need something only a phone call gets.
 - **`make_call`** dials a business with your question in `context`. Kai works the phone tree and asks.
 - **`check_call_status`** shows the live transcript while the call runs, then returns the outcome.
 - **`send_call_note`** steers Kai mid-call. **`answer_call_question`** answers when Kai needs something from you.
-- **`hold_for_me`** waits on hold and connects you when a person picks up. **`connect_me`** rings your phone and bridges you in.
-- **`report_language`** gets the answer back in your language while Kai speaks English on the line.
+- **`make_call`** with `hold_for_me` waits on hold and connects you when a person picks up; with `connect_me` it rings your phone and bridges you in.
+- **`make_call`** with `report_language` gets the answer back in your language while Kai speaks English on the line.
 - **`get_transcript`** and **`get_call_recording`** hand you the full record.
 - **`join_meeting`** sends Kai into Zoom, Meet, Teams or Webex to take notes.
-
-</td>
-<td width="50%" valign="top">
 
 ### Kai answers calls
 
@@ -135,26 +137,23 @@ For a business that can't get to every ring.
 - **`set_up_phone_system`** turns a number into a phone system: the team's phones ring first and Kai answers what they miss.
 - **`get_inbox`** answers "what did I miss?" in one read: who called and what they wanted.
 - **`list_leads`**, **`list_voicemails`** and **`send_sms`** run the follow-up.
-- **`update_agent_config`** changes the greeting, prompt and voice. **`rollback_config`** restores any saved version.
+- **`update_agent_config`** changes the greeting, prompt and voice. **`rollback_config`** rolls the greeting, prompt, voice and model back to a saved version.
 - **`buy_number`**, **`attach_number`** and **`set_owner_phone`** get a line live from a chat window.
 - **`run_eval`** grades Kai against saved test conversations before real callers arrive.
 
-</td>
-</tr>
-</table>
 
 ### Built to be trusted with a phone
 
 - **Every tool is annotated.** `readOnlyHint`, `destructiveHint`, `idempotentHint` and `openWorldHint` on all of them, so your client knows what can change the world before it asks.
-- **Retries are safe.** `make_call` takes an `idempotency_key`; a retried request never places a second call.
+- **Retries are safe.** `make_call` takes an `idempotency_key`; a retry with the same key never places a second call.
 - **Calls go to businesses.** Kai calls business lines. A callback to a cell phone needs that business's verified inbound consent for that exact number, and opt-outs always block.
 - **Recording is disclosed.** Into a state where everyone on a call must know it is recorded, Kai's first words say so.
-- **Changes have a history.** Config edits land in versioned history (`get_change_history`), and `rollback_config` restores a saved version.
+- **Changes have a history.** Config edits land in versioned history (`get_change_history`), and `rollback_config` rolls back to a saved version.
 - **Scopes are narrow.** API keys carry scopes like `calls:read` and `agents:write`; the calling endpoint exposes only the calling job.
 
 ## All tools
 
-The account endpoint lists every tool below. The live [`server card`](https://www.kaicalls.com/.well-known/mcp/server-card.json) and `tools/list` are the source of truth; [`mcp.json`](mcp.json) and [`server-card.json`](server-card.json) in this repo are snapshots. Deeper notes on the core tools are in [`docs/tools.md`](docs/tools.md).
+The live [server card](https://www.kaicalls.com/.well-known/mcp/server-card.json) lists every tool below and is the source of truth; [`mcp.json`](mcp.json) and [`server-card.json`](server-card.json) in this repo are snapshots. Deeper notes on the core tools are in [`docs/tools.md`](docs/tools.md).
 
 <details>
 <summary><b>Calls Kai makes</b> (17)</summary>
@@ -190,7 +189,7 @@ The account endpoint lists every tool below. The live [`server card`](https://ww
 | `get_lead` | `calls:read` | read | Get full details for a single lead by ID, including the latest AI lead score and explanation. |
 | `list_voicemails` | `calls:read` | read | List recent voicemails for the authenticated business, including transcripts and recording URLs. |
 | `list_sms_messages` | `sms:read` | read | Read SMS and WhatsApp message evidence for accessible businesses (sms:read), including provider message ID, carrier status, delivery/failure timestamps and failure code. |
-| `get_inbox` | `` | read | Answer "what did I miss?" in one read: the business's calls since a moment (default the last 24 hours, at most 30 days) with who called and what they wanted, every… |
+| `get_inbox` | — | read | Answer "what did I miss?" in one read: the business's calls since a moment (default the last 24 hours, at most 30 days) with who called and what they wanted, every… |
 | `open_dashboard` | `calls:read` | read | Show the owner their KaiCalls dashboard right in the chat: an overview of calls, unheard voicemails, texts waiting on a reply, open to-dos and new leads; an inbox… |
 | `get_analytics` | `calls:read` | read | Get a dashboard summary (lead counts by status, conversion rate, call volume and duration, top agents, and business outcomes by type) over a recent time window. |
 | `upsert_lead` | `leads:write` | write | Create a new lead or update existing leads for the authenticated business, routed through the governed leads API (business access-checked, usage-logged, and audited). |
@@ -223,7 +222,7 @@ The account endpoint lists every tool below. The live [`server card`](https://ww
 | `confirm_notification_destination` | `agents:write` | write | APPROVAL-GATED. |
 | `retry_activation_notification` | `agents:write` | write | APPROVAL-GATED. |
 | `choose_customer_route` | `numbers:write` | write | APPROVAL-GATED. |
-| `set_business_hours` | `` | write | Change the business's opening hours, timezone, or one-off closed dates ("we're closed Friday the 27th"). |
+| `set_business_hours` | — | write | Change the business's opening hours, timezone, or one-off closed dates ("we're closed Friday the 27th"). |
 | `request_emergency_address` | `numbers:write` | write | Set the emergency (E911) service address for one of the business's phone numbers with the phone carrier, so a 911 call from that line reaches the right dispatcher. |
 | `request_number_purchase` | `numbers:write` | write | Buy a specific available phone number for the business from the phone carrier, with the owner's confirmed approval. |
 | `get_business_verification` | `workspaces:read` | read | Read tenant-scoped business-verification document references, pending/approved/rejected staff-review states and secure upload requirements. |
@@ -250,8 +249,8 @@ The account endpoint lists every tool below. The live [`server card`](https://ww
 | `get_phone_system_status` | `numbers:read` | read | Read saved phone-system configuration: extension, resource IDs (never secrets), assigned line, and agreement. |
 | `add_team_phone` | `numbers:write` | write | Add a teammate's (or the owner's) cell to the phones that ring before Kai answers. |
 | `attach_number` | `numbers:write` | write | Assign a phone number already in the KaiCalls registry pool to a business (and optionally route it directly to an agent). |
-| `attach_own_twilio_number` | `` | write | Have a voice agent answer calls on ONE number from the business's own connected Twilio account, calls only. |
-| `detach_own_twilio_number` | `` | write | Stop a voice agent answering a number from the business's own connected Twilio account and put back the call setting (VoiceUrl and VoiceMethod) the number had before… |
+| `attach_own_twilio_number` | — | write | Have a voice agent answer calls on ONE number from the business's own connected Twilio account, calls only. |
+| `detach_own_twilio_number` | — | write | Stop a voice agent answering a number from the business's own connected Twilio account and put back the call setting (VoiceUrl and VoiceMethod) the number had before… |
 | `set_owner_phone` | `agents:write` | write | Saves the owner's own mobile number on the business record (the number Kai texts whenever it takes a call for the owner) so Kai can ring it first and so… |
 | `detach_number` | `numbers:write` | write | Release a phone number from a business back to the unassigned registry pool. |
 | `search_available_numbers` | `numbers:read` | read | Search live carrier inventory. |
