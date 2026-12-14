@@ -1,0 +1,17 @@
+{
+  "name": "kaicalls",
+  "displayName": "KaiCalls",
+  "version": "1.0.0",
+  "description": "Put Kai on a phone number for your business in one prompt. Kai answers like a secretary, texts the owner after every call, and calls businesses for you.",
+  "author": { "name": "KaiCalls", "url": "https://www.kaicalls.com" },
+  "homepage": "https://www.kaicalls.com?utm_source=claude_code&utm_medium=plugin",
+  "repository": "https://github.com/KaiCalls/kaicalls-mcp",
+  "license": "MIT",
+  "keywords": ["phone", "voice", "calls", "secretary", "mcp"],
+  "mcpServers": {
+    "kaicalls": {
+      "type": "http",
+      "url": "https://www.kaicalls.com/api/mcp"
+    }
+  }
+}
