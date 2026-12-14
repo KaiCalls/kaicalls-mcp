@@ -8,6 +8,8 @@ any MCP client (Claude, ChatGPT, Cursor, your own agent) through one hosted serv
 The same server can also give a business its own line that Kai answers. See
 [current plans and pricing](https://www.kaicalls.com/pricing?utm_source=github&utm_medium=readme).
 
+**Try a task** · [Check stock and total price](examples/stock.md) · [Find open appointment times](examples/times.md)
+
 This repository is the **public connector definition** for the hosted KaiCalls MCP
 server — it documents the endpoint, authentication, and tool catalog so MCP clients
 and directories can discover and connect to it.
