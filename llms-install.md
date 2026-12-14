@@ -5,9 +5,8 @@ assistant) how to connect a client to the **KaiCalls** MCP server.
 
 **What it gives your agent:** a phone. Your agent calls `make_call` with a US or
 Canada business number and what to ask; Kai calls, asks, and `check_call_status`
-returns what the business said. The first call to a business line (landline, VoIP
-or toll-free) is free, with no card and no ID check. The user signs in to KaiCalls
-once to connect. Kai does not place AI calls to cell phones.
+returns what the business said. The user signs in to KaiCalls once to connect.
+Kai calls business lines (landline, VoIP or toll-free).
 
 KaiCalls is a **hosted, remote** MCP server. There is **nothing to clone, build,
 install, or run locally** — no `npm install`, no `pip install`, no process to start.
@@ -21,7 +20,7 @@ package to install or a command to run; the only step is editing the MCP client 
 | **MCP endpoint** | `https://www.kaicalls.com/api/mcp` |
 | **Transport** | Streamable HTTP (JSON-RPC over HTTP POST) |
 | **Auth** | OAuth 2.1 (PKCE S256 + DCR) **or** a `kc_live_` API key as a Bearer token |
-| **Tools** | 171 on the account endpoint (60 read-only, 111 write/setup); 37 on the setup endpoint |
+| **Tools** | 200+ on the account endpoint; 19 on the calling endpoint (`/api/mcp/calls`); 38 on the setup endpoint |
 
 For agent-driven setup, prefer the **API-key** path — it requires no interactive OAuth
 browser round-trip.

@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="styles.css">
+<style>
+.card{width:1280px;height:400px;display:flex}
+.left{position:relative;flex:1;padding:46px 0 0 56px}
+.lockup{height:62px;margin-left:-4px}
+h1{font-size:59px;line-height:1.02;margin-top:26px;white-space:nowrap}
+h1 b{color:var(--blue);font-weight:700}
+.sub{font-size:23px;line-height:1.42;color:var(--muted);margin-top:18px;max-width:770px}
+.chips{display:flex;gap:10px;margin-top:24px;align-items:center}
+.works{font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--faint);font-weight:600;margin-right:6px}
+.right{position:relative;width:372px;border-left:1px solid var(--border);background:var(--panel);display:flex;flex-direction:column}
+.row{flex:1;padding:0 34px;display:flex;flex-direction:column;justify-content:center;position:relative}
+.row+.row{border-top:1px solid var(--border)}
+.tag{display:flex;align-items:center;gap:12px;font-size:14px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--faint)}
+.ic{width:40px;height:40px;border-radius:50%;background:var(--blue-soft);display:grid;place-items:center}
+.ic svg{width:20px;height:20px;stroke:var(--blue);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.t{font-family:'Space Grotesk';font-weight:600;font-size:25px;letter-spacing:-.015em;line-height:1.22;margin-top:14px}
+.m{font-size:15px;color:var(--blue-ink);margin-top:10px}
+</style></head><body>
+<div class="card">
+  <div class="left">
+    <div class="grid" style="mask-image:linear-gradient(90deg,transparent 30%,#000);-webkit-mask-image:linear-gradient(90deg,transparent 35%,#000)"></div>
+    <img class="lockup l" src="../kai-lockup-horizontal-light.png"><img class="lockup d" src="../kai-lockup-horizontal-dark.png">
+    <h1 class="h">Kai makes and answers calls.</h1>
+    <p class="sub">One MCP server gives your agent a phone: call any business and get the answer back, or give a business a line Kai answers.</p>
+    <div class="chips"><span class="works">Works in</span><span class="chip">Claude</span><span class="chip">ChatGPT</span><span class="chip">Cursor</span><span class="chip">Gemini CLI</span><span class="chip">Hermes</span></div>
+  </div>
+  <div class="right">
+    <div class="row">
+      <div class="tag"><span class="ic"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>Outgoing</div>
+      <div class="t">Kai calls a business and brings back the answer.</div>
+      <div class="m mono">make_call</div>
+    </div>
+    <div class="row">
+      <div class="tag"><span class="ic"><svg viewBox="0 0 24 24"><path d="M17 7 7 17M15 17H7V9"/></svg></span>Incoming</div>
+      <div class="t">Kai answers a business line and handles the call.</div>
+      <div class="m mono">set_up_phone_system</div>
+    </div>
+  </div>
+</div></body></html>

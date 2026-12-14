@@ -49,7 +49,7 @@ KaiCalls dashboard under **Settings → API Keys**.
 | `workspaces:read`, `workspaces:write` | the setup checklist, business verification, customer workspaces, `get_agency_workspace` and the `agency_*` tools (the `agency_billing_*` tools use `billing:write` instead) |
 
 The exact scope of every tool is listed in [`../mcp.json`](../mcp.json) and the
-[README](../README.md#tools).
+[README](../README.md#all-tools).
 
 A key only ever sees data for the business it is scoped to. Reads are bounded to that
 tenant (closed-world). Write/setup tools mutate live account configuration or place
