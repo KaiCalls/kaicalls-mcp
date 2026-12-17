@@ -34,10 +34,12 @@ It's a hosted MCP server. Nothing to install, no telephony to wire up, no carrie
 | **Cursor** | **[Add to Cursor](https://cursor.com/install-mcp?name=kaicalls&config=eyJ1cmwiOiAiaHR0cHM6Ly93d3cua2FpY2FsbHMuY29tL2FwaS9tY3AifQ%3D%3D)** |
 | **VS Code** | **[Install in VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=kaicalls&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//www.kaicalls.com/api/mcp%22%7D)** |
 
+**Have Claude phone a business for you.** Install the Claude Code plugin, then ask: *"Call Luigi's on Main St and order a large pepperoni for pickup at 7."* The `call-for-me` skill writes the brief, Kai places the call, Claude follows the live transcript, steers Kai mid-call and reports the result. Ask it to wait on hold and Kai rings you when a person picks up. No phone account, voice key or Docker.
+
 **Put Kai on your business phone in one prompt.** Install the Claude Code plugin, then ask: *"Put Kai on a phone number for my business."* The plugin's skill runs one tool, `set_up_business`, which saves the business, reads its website and returns the live number once the owner has paid. Run it twice and it still never buys a second number.
 
 ```bash
-# Claude Code plugin (server + setup skill)
+# Claude Code plugin (server + call-for-me and business-line skills)
 claude plugin install kaicalls --marketplace KaiCalls/kaicalls-mcp
 
 # Codex
